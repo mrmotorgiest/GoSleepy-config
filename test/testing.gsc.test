@@ -9,11 +9,9 @@
 
     //vectors need to have <vector[i]> in them otherwise they will be declared as arrays
     vec<vector[2]> : {1 , 10}
-
-    asci_char<char> : 0xab
+    
     int1:102
-    int2<int>:102
-    int3 = 102
+    int3 : 12 //tst
 
     class{
         int1 : 103

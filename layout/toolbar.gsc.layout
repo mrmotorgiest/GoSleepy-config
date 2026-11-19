@@ -1,8 +1,3 @@
 .toolbar{
-    items.type: button
-    items<$id , action> {
-        Home : test
-        Edit : test
-        Misc : test
-    }
+    intw : 1022224252
 }
