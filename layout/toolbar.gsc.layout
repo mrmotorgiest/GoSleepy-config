@@ -1,3 +1,18 @@
-.toolbar{
-    intw : 1022224252
+// made for 1920x1080 resolution 
+.menubar{
+    width : 1920
+    height : 50
+    orientation : "horizontal"
+    
+    // buttons require  label , function 
+    // and can be modified by $style configs
+    buttons($type : button) {
+        "testing" , file.testing()
+        "testing2" , file.testing2()
+    }
+
+    //register items so they will get read in config
+    $register {
+        buttons
+    }
 }

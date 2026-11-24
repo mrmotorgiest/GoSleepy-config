@@ -1,10 +1,10 @@
-// the "$" is so when unmarshalling will automaticly include other files
 $include {
-    "test/*"
-    "layout/toolbar.gsc.layout"
+    "layout/*"
 }
 
-// this will create an main.setup object
+// this will create an root.setup object
 .setup {
-    intsa : 120
+    resolution : 1920x1080
+    tiling : "Floating"
+    mindow_mode : "fullscreen"
 }
