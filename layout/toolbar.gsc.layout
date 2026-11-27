@@ -5,10 +5,12 @@
     orientation : "horizontal"
     
     // buttons require  label , function 
-    // and can be modified by $style configs
+    // and can be modified by .gsc.style configs
     buttons($type : button) {
-        "testing" , file.testing()
-        "testing2" , file.testing2()
+        "file" , file.testing()
+        "edit" , file.testing()
+        "tools" , file.testing()
+        "misc" , file.testing()
     }
 
     //register items so they will get read in config

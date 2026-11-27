@@ -1,0 +1,16 @@
+// .gsc.style files will always be decoded as style files
+// smth like Qss but for GoSleepy
+$use .menubar
+
+buttons {
+    display_type : flex
+    align_items: center
+
+    gap: 10px        
+    border: 1px , #ffffff
+    padding: 12px
+
+    border_sizing: horizontal , 100%
+
+    font : "assets/fonts/OpenSans-Regular.ttf"
+}
