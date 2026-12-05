@@ -10,6 +10,25 @@ Every configuration starts from **main.gsc** whose directory acts as root direct
 And it allows commands to be run using ``$``, and user defined commands using ``&``.
 
 # include and filetypes
-**.gsc.** configurations are supposed to be included from the main.gsc or the files it has allready included using ``$include {}``.<br>
+**.gsc.** configurations are supposed to be included from the main.gsc or the files it has allready included using ``$include {}`` from the **main.gsc** file.<br>
 
 Currently theres only **layout** , **.style** and **command** beign developed. <br>
+
+# syntax
+Currently .gsc. files are written with syntax simmilar to YAML and some golang aspects like packages. <br>
+the .gsc. files are written like: <br>
+``` 
+.package {
+    variable : 101
+    variable2<int> : 201
+    subpackage {
+
+    }
+    specialsub($type) {
+
+    }
+    array: {}
+}
+```
+packages can be accsesed or made like ``root.package``, and can be modified from any file.<br>
+Variables can be casted (simmilar to rust) using < type > if needed.
